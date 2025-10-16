@@ -10,5 +10,5 @@
 // let frutas = ['Pedro', 'Thiago', 'Carlos'];
 // console.log (frutas[1]);
 
-let frutas = ['Pedro', 'Thiago', 'João'];
+let frutas = ['Pedro', 'Thiago', 'Carlos'];
 console.log (frutas[2]);
